@@ -1,0 +1,18 @@
+{
+  "heading": "G6M2Eng_assessment_writing",
+  "topics": [
+    {
+      "heading": "Writing Activity",
+      "questions": [
+       
+        {
+          "questionNo": 1,
+          "type":"long",
+          "question": "<b>Imagine you recently celebrated your birthday at home with your family and close friends. There were games, music, decorations, and a delicious cake. Your cousin, who lives in another city, could not attend the celebration.</b><br>Write an informal letter to your cousin describing how you celebrated your birthday, what made the day special, and how much you missed them.<br>Guidelines: <ul><li>Begin with a friendly greeting. </li><li>Describe the celebration and fun activities in detail. </li><li>Share your feelings and excitement. </li><li>Mention how you felt about your cousin not being there. </li><li>End the letter warmly with a friendly closing. </li></ul>",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
